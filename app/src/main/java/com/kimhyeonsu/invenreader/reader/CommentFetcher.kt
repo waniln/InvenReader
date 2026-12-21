@@ -12,7 +12,7 @@ import okhttp3.Request
  * 남은 블록 전부를 titles="100|200|..." 한 번의 요청으로 채워서 받는다(실측 검증됨).
  */
 class CommentFetcher(
-    private val client: OkHttpClient = OkHttpClient(),
+    private val client: OkHttpClient = NetworkClient.shared,
 ) {
     suspend fun fetch(boardId: String, articleId: String): List<Comment> =
         withContext(Dispatchers.IO) {
