@@ -1,0 +1,24 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# release 서명 키 — 절대 커밋하지 않는다. 길드원 배포 때 설치가 안 되게 하려면
+# 이 키 하나만 있으면 되므로 따로(예: 비밀번호 관리자) 백업해 둘 것.
+/keystore/
+keystore.properties
+
+# 실제 인벤 게시글·댓글(실명 닉네임 포함)을 그대로 저장한 테스트 픽스처 —
+# 저작권·개인정보 때문에 저장소에 올리지 않는다. 로컬에는 그대로 남아 테스트에 쓰인다.
+/app/src/test/resources/samples/
